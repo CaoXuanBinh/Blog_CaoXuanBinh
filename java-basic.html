@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<title>Java Cơ Bản: Hành Trình Bắt Đầu Lập Trình - Blog của Cao Xuân Bình</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+<style>
+  /* Custom CSS for gradient header */
+  .gradient-header {
+    background: linear-gradient(to right, #6a11cb 0%, #2575fc 100%);
+    color: white;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    position: relative;
+    overflow: hidden; /* Ensure gradient covers full width */
+  }
+  .gradient-header a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+  }
+  .gradient-header a:hover {
+    color: white;
+  }
+  /* Custom CSS for code block */
+  pre {
+    background-color: #272822;
+    color: #f8f8f2;
+    padding: 15px;
+    border-radius: 5px;
+    overflow-x: auto;
+  }
+  .author-card {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.05);
+    margin-top: 20px; /* Adjust as needed */
+  }
+  .author-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+  }
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Blog của Cao Xuân Bình</a>
+  </div>
+</nav>
+
+<header class="gradient-header">
+  <div class="container">
+    <a href="blog.html" class="d-block mb-3 small">&larr; Quay lại Blog</a>
+    <h1 class="display-5 fw-bold mb-2">Java Cơ Bản: Hành Trình Bắt Đầu Lập Trình</h1>
+    <p class="lead mb-0">15/10/2025 • Tác giả: Cao Xuân Bình</p>
+  </div>
+</header>
+
+<main class="container my-5">
+  <div class="row">
+    <div class="col-lg-8">
+      <article>
+        <p>Java là một trong những ngôn ngữ lập trình phổ biến nhất trên thế giới. Được phát triển bởi Sun Microsystems vào năm 1995, Java đã trở thành nền tảng cho hàng triệu ứng dụng từ web, mobile cho đến enterprise.</p>
+
+        <h2 class="mt-4">Tại Sao Nên Học Java?</h2>
+        <p>Java có nhiều ưu điểm vượt trội:</p>
+        <ul>
+          <li><strong>Độc lập nền tảng</strong>: Viết một lần, chạy ở bất kỳ đâu (Write Once, Run Anywhere - WORA)</li>
+          <li><strong>Hướng đối tượng</strong>: Hỗ trợ đầy đủ OOP giúp code dễ bảo trì</li>
+          <li><strong>Bảo mật cao</strong>: Có cơ chế bảo mật mạnh mẽ</li>
+          <li><strong>Hiệu suất tốt</strong>: JVM tối ưu hóa code tại runtime</li>
+          <li><strong>Cộng đồng lớn</strong>: Có rất nhiều thư viện và framework</li>
+        </ul>
+
+        <h2 class="mt-4">Cài Đặt Java</h2>
+        <p>Để bắt đầu, bạn cần cài đặt JDK (Java Development Kit):</p>
+        <ol>
+          <li>Tải JDK từ oracle.com</li>
+          <li>Cài đặt theo hướng dẫn</li>
+          <li>Thiết lập biến môi trường JAVA_HOME</li>
+          <li>Kiểm tra: <code>java -version</code></li>
+        </ol>
+
+        <h2 class="mt-4">Chương Trình Hello World Đầu Tiên</h2>
+        <pre><code>public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}</code></pre>
+
+        <p>Để chạy chương trình:</p>
+        <ol>
+          <li>Lưu file với tên <code>HelloWorld.java</code></li>
+          <li>Biên dịch: <code>javac HelloWorld.java</code></li>
+          <li>Chạy: <code>java HelloWorld</code></li>
+        </ol>
+
+        <h2 class="mt-4">Các Khái Niệm Cơ Bản</h2>
+
+        <h3 class="mt-3">Biến và Kiểu Dữ Liệu</h3>
+        <p>Java là ngôn ngữ có kiểu dữ liệu tĩnh, bạn phải khai báo kiểu trước khi sử dụng:</p>
+        <pre><code>int age = 25;
+double height = 1.75;
+String name = "Thành";
+boolean isStudent = true;</code></pre>
+
+        <h3 class="mt-3">Vòng Lặp</h3>
+        <p>Java hỗ trợ nhiều loại vòng lặp:</p>
+        <pre><code>// For loop
+for (int i = 0; i &lt; 10; i++) {
+    System.out.println(i);
+}
+
+// While loop
+int count = 0;
+while (count &lt; 5) {
+    System.out.println(count);
+    count++;
+}</code></pre>
+
+        <h3 class="mt-3">Điều Kiện</h3>
+        <pre><code>if (age >= 18) {
+    System.out.println("Bạn đã trưởng thành");
+} else {
+    System.out.println("Bạn còn nhỏ");
+}</code></pre>
+
+        <h2 class="mt-4">Kết Luận</h2>
+        <p>Java là một ngôn ngữ mạnh mẽ và linh hoạt. Với những kiến thức cơ bản này, bạn đã sẵn sàng để bắt đầu hành trình lập trình Java. Hãy thực hành nhiều để nắm vững các khái niệm này!</p>
+      </article>
+    </div>
+    <div class="col-lg-4">
+      <div class="author-card text-center">
+        <img src="assets/img/avatar.jpg" alt="Avatar tác giả" class="author-avatar">
+        <h5 class="fw-bold mb-1">Cao Xuân Bình</h5>
+        <p class="text-muted small">Sinh viên HUTECH</p>
+        <p class="small">Lập trình viên đam mê Java, JavaScript, và lập trình mạng.</p>
+        <div>
+          <a href="#" class="text-secondary me-2"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-secondary me-2"><i class="fab fa-github"></i></a>
+          <a href="#" class="text-secondary"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="py-4 bg-light border-top">
+  <div class="container text-center small text-muted">
+    © 2025 Blog của Cao Xuân Bình
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://kit.fontawesome.com/your-font-awesome-kit.js" crossorigin="anonymous"></script> </body>
+</html>

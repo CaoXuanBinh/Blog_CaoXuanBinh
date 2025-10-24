@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<title>Về tôi - Blog của Cao Xuân Bình</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+<style>
+  .gradient-header {
+    background: linear-gradient(to right, #6a11cb 0%, #2575fc 100%); /* Màu mẫu từ hình ảnh */
+    color: white;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+  }
+  .section-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+  .info-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    height: 100%;
+  }
+  .info-card h5 {
+    font-weight: 700;
+    margin-bottom: 15px;
+  }
+  .avatar-lg-about {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  .purple-text { color: #6a11cb; }
+  .pink-text { color: #e91e63; }
+  .box-shadow-purple { box-shadow: 4px 0 0 0 #6a11cb inset, 0 4px 15px rgba(0, 0, 0, 0.05); }
+  .box-shadow-pink { box-shadow: 4px 0 0 0 #e91e63 inset, 0 4px 15px rgba(0, 0, 0, 0.05); }
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Blog của Cao Xuân Bình</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link active fw-bold" href="about.html">Về tôi</a></li>
+        <li class="nav-item"><a class="nav-link" href="projects.html">Dự án</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Liên hệ</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="gradient-header">
+  <div class="container">
+    <h1 class="display-4 fw-bold mb-2">Về Tôi</h1>
+    <p class="lead mb-0">Tìm hiểu thêm về hành trình lập trình của tôi</p>
+  </div>
+</header>
+
+<main class="container my-5">
+  <section class="mb-5">
+    <div class="row g-5">
+      <div class="col-lg-4 text-center">
+        <img src="assets/img/avatar.jpg" alt="Cao Xuân Bình" class="avatar-lg-about mb-3">
+        <h3 class="fw-bold">Cao Xuân Bình</h3>
+        <p class="text-muted">Lập trình viên ASP.NET Core & Frontend</p>
+      </div>
+      <div class="col-lg-8">
+        <h2 class="fw-bold mb-3">Giới thiệu</h2>
+        <p>Xin chào! Tôi là Cao Xuân Bình, lập trình viên với niềm đam mê xây dựng các ứng dụng web hiệu năng cao. Tôi đã có kinh nghiệm với ASP.NET Core ở phía backend và các framework/thư viện hiện đại như Bootstrap, JavaScript ở phía frontend.</p>
+        
+        <h4 class="fw-bold mt-4 mb-2">Mục tiêu phát triển</h4>
+        <p>Tôi luôn tìm kiếm cơ hội để học hỏi công nghệ mới, đóng góp vào các dự án thú vị và chia sẻ kiến thức thông qua blog này.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mb-5">
+    <h2 class="section-title">Kỹ Năng</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="info-card">
+          <h5 class="purple-text">ASP.NET Core / C#</h5>
+          <ul>
+            <li>ASP.NET Core MVC & Web API</li>
+            <li>Entity Framework Core</li>
+            <li>LINQ, Async/Await</li>
+            <li>Dependency Injection</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="info-card">
+          <h5 class="pink-text">Frontend</h5>
+          <ul>
+            <li>HTML5 & CSS3, SCSS</li>
+            <li>JavaScript ES6+</li>
+            <li>Bootstrap 5</li>
+            <li>Responsive Design</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="info-card">
+          <h5 class="purple-text">Database & Tools</h5>
+          <ul>
+            <li>SQL Server, MySQL</li>
+            <li>Queries & Joins</li>
+            <li>Git & GitHub</li>
+            <li>VS Code, Visual Studio</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mb-5">
+    <h2 class="section-title">Mục Tiêu Sự Nghiệp</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="info-card box-shadow-purple">
+          <h4 class="purple-text fw-bold">Ngắn Hạn</h4>
+          <ul class="list-unstyled">
+            <li><span class="purple-text me-2">&check;</span> Tốt nghiệp với thành tích tốt</li>
+            <li><span class="purple-text me-2">&check;</span> Nắm vững các ngôn ngữ lập trình hiện đại</li>
+            <li><span class="purple-text me-2">&check;</span> Xây dựng portfolio mạnh mẽ</li>
+            <li><span class="purple-text me-2">&check;</span> Tìm được công việc lập trình chuyên nghiệp</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="info-card box-shadow-pink">
+          <h4 class="pink-text fw-bold">Dài Hạn</h4>
+          <ul class="list-unstyled">
+            <li><span class="pink-text me-2">&check;</span> Trở thành lập trình viên giỏi</li>
+            <li><span class="pink-text me-2">&check;</span> Chuyên gia trong lập trình mạng</li>
+            <li><span class="pink-text me-2">&check;</span> Đóng góp cho cộng đồng mã nguồn mở</li>
+            <li><span class="pink-text me-2">&check;</span> Chia sẻ kiến thức với những người khác</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="py-4 bg-light border-top">
+  <div class="container text-center small text-muted">
+   Email: <a href="mailto:caoxuanbinhdmx123@gmail.com">caoxuanbinhdmx123@gmail.com</a>  © 2025 Blog của Cao Xuân Bình
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

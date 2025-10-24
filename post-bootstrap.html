@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<title>Tùy chỉnh giao diện với Bootstrap 5 - Blog của Cao Xuân Bình</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+<style>
+  .gradient-header {
+    background: linear-gradient(to right, #6a11cb 0%, #2575fc 100%);
+    color: white;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .gradient-header a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+  }
+  .gradient-header a:hover {
+    color: white;
+  }
+  .author-card {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.05);
+    margin-top: 20px;
+  }
+  .author-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+  }
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Blog của Cao Xuân Bình</a>
+  </div>
+</nav>
+
+<header class="gradient-header">
+  <div class="container">
+    <a href="blog.html" class="d-block mb-3 small">&larr; Quay lại Blog</a>
+    <h1 class="display-5 fw-bold mb-2">Tùy chỉnh giao diện với Bootstrap 5</h1>
+    <p class="lead mb-0">12/2024 • Tác giả: Cao Xuân Bình</p>
+  </div>
+</header>
+
+<main class="container my-5">
+  <div class="row">
+    <div class="col-lg-8">
+      <article>
+        <p>Bootstrap là framework CSS phổ biến nhất thế giới, được thiết kế để phát triển web responsive (phản hồi) và mobile-first một cách nhanh chóng. Bootstrap 5, phiên bản mới nhất, đã loại bỏ jQuery và chuyển sang sử dụng Vanilla JavaScript, giúp cải thiện hiệu suất đáng kể.</p>
+        
+        <h2 class="mt-4">Lợi ích của việc tùy chỉnh Bootstrap</h2>
+        <p>Mặc dù Bootstrap cung cấp sẵn một thư viện các thành phần (components) và tiện ích (utilities), việc tùy chỉnh là rất quan trọng để:</p>
+        <ul>
+          <li><strong>Tạo dấu ấn riêng</strong>: Đảm bảo trang web của bạn không bị "giống Bootstrap" (Bootstrap-look).</li>
+          <li><strong>Đồng bộ thương hiệu</strong>: Điều chỉnh màu sắc, phông chữ và bố cục để phù hợp với nhận diện thương hiệu.</li>
+          <li><strong>Tối ưu kích thước file</strong>: Chỉ bao gồm các module CSS/JS thực sự cần thiết, giảm thời gian tải.</li>
+        </ul>
+
+        <h2 class="mt-4">Cách tùy chỉnh cơ bản</h2>
+        <p>Phương pháp tùy chỉnh hiệu quả nhất là sử dụng <strong>Sass</strong>. Bạn có thể ghi đè các biến Sass mặc định của Bootstrap (như `$primary`, `$font-family`) trước khi import toàn bộ framework. Điều này giúp bạn kiểm soát giao diện một cách toàn diện mà không cần viết lại toàn bộ CSS.</p>
+      </article>
+    </div>
+    <div class="col-lg-4">
+      <div class="author-card text-center">
+        <img src="assets/img/avatar.jpg" alt="Avatar tác giả" class="author-avatar">
+        <h5 class="fw-bold mb-1">Cao Xuân Bình</h5>
+        <p class="text-muted small">Sinh viên HUTECH</p>
+        <p class="small">Lập trình viên đam mê Java, JavaScript, và lập trình mạng.</p>
+        <div>
+          <a href="#" class="text-secondary me-2"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-secondary me-2"><i class="fab fa-github"></i></a>
+          <a href="#" class="text-secondary"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="py-4 bg-light border-top">
+  <div class="container text-center small text-muted">© 2025 Blog của Cao Xuân Bình</div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://kit.fontawesome.com/your-font-awesome-kit.js" crossorigin="anonymous"></script>
+</body>
+</html>

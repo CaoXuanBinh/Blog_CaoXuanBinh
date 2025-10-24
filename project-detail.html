@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<title>Chi tiết Dự án Mẫu - Blog của Cao Xuân Bình</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+
+<style>
+  /* CSS Hero Banner Lớn cho trang chi tiết */
+  .banner-hero-blue {
+    background-color: #007bff; /* Màu xanh đồng nhất (Primary Blue) */
+    color: white; 
+    padding-top: 8rem; 
+    padding-bottom: 8rem;
+    text-align: center;
+  }
+  .banner-hero-blue .display-3 {
+    font-size: 4rem;
+  }
+</style>
+
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Blog của Cao Xuân Bình</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">Về tôi</a></li>
+        <li class="nav-item"><a class="nav-link active" href="projects.html">Dự án</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Liên hệ</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="banner-hero-blue text-start pt-5 pb-5"> 
+  <div class="container">
+    <a href="projects.html" class="text-white mb-2 d-inline-block opacity-75 text-decoration-none">
+      <small>&larr; Quay lại danh sách Dự án</small>
+    </a>
+    
+    <div class="text-center mt-3">
+      <h1 class="display-3 fw-bold">Caro Online (ASP.NET Core)</h1>
+      <p class="lead text-white-75">Chi tiết về dự án đa người chơi theo thời gian thực.</p>
+    </div>
+  </div>
+</header>
+<main class="container my-5">
+  
+  <div class="row">
+    <div class="col-lg-8">
+      <img src="https://picsum.photos/seed/project-detail/1200/600" class="img-fluid rounded shadow-sm mb-4" alt="Ảnh chi tiết dự án">
+      
+      <h2>Mô tả Dự án</h2>
+      <p>Dự án này là một trò chơi cờ Caro trực tuyến cho phép nhiều người chơi tương tác với nhau. Nó được phát triển nhằm mục đích luyện tập các công nghệ Backend thời gian thực.</p>
+      <p>Các tính năng chính bao gồm:</p>
+      <ul>
+        <li>Hệ thống đăng nhập/đăng ký cơ bản.</li>
+        <li>Chức năng tạo và tham gia phòng chơi.</li>
+        <li>Tính năng Chat trực tiếp trong phòng chơi (sử dụng SignalR).</li>
+        <li>Bảng xếp hạng người chơi.</li>
+      </ul>
+      
+      <h2>Công nghệ sử dụng</h2>
+      <ul class="list-unstyled">
+        <li><span class="badge bg-primary">Backend:</span> ASP.NET Core, C#</li>
+        <li><span class="badge bg-success">Realtime:</span> SignalR</li>
+        <li><span class="badge bg-info text-dark">Frontend:</span> HTML, CSS, JavaScript (Vanilla), Bootstrap 5</li>
+        <li><span class="badge bg-warning text-dark">Database:</span> SQL Server (Entity Framework Core)</li>
+      </ul>
+      
+      
+      
+    </div>
+  </div>
+</main>
+
+<footer class="py-4 bg-light border-top">
+  <div class="container text-center small text-muted">
+    Email: <a href="mailto:caoxuanbinhdmx123@gmail.com">caoxuanbinhdmx123@gmail.com</a> | © 2025 Blog của Cao Xuân Bình
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

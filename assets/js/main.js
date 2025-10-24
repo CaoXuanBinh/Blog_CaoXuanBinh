@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded', function(){console.log('Blog của Cao Xuân Bình loaded');});

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<title>Dự án - Blog của Cao Xuân Bình</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+
+<style>
+  .banner-secondary-blue {
+    background-color: #007bff; /* Màu xanh đồng nhất */
+    color: white;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Blog của Cao Xuân Bình</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">Về tôi</a></li>
+        <li class="nav-item"><a class="nav-link active" href="projects.html">Dự án</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Liên hệ</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="banner-secondary-blue">
+  <div class="container">
+    <h1 class="display-4 fw-bold">Dự án</h1>
+    <p class="lead">Những sản phẩm tôi đã tham gia xây dựng hoặc tự phát triển.</p>
+  </div>
+</header>
+<main class="container my-5">
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="https://picsum.photos/seed/p1/800/450" class="card-img-top" alt="p1">
+        <div class="card-body">
+          <h5 class="card-title">Caro Online (ASP.NET Core)</h5>
+          <p class="card-text text-muted small">Game caro đa người chơi, quản lý tài khoản và xếp hạng.</p>
+          <a class="btn btn-sm btn-outline-primary mt-2" href="project-detail.html">Xem dự án</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="https://picsum.photos/seed/blog/800/450" class="card-img-top" alt="Blog cá nhân">
+        <div class="card-body">
+          <h5 class="card-title">Blog cá nhân (Static)</h5>
+          <p class="card-text text-muted small">Trang blog tĩnh dùng Bootstrap 5, tối ưu SEO cơ bản.</p>
+          <a class="btn btn-sm btn-outline-primary mt-2" href="blog-detail.html">Xem dự án</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="https://picsum.photos/seed/ios/800/450" class="card-img-top" alt="Ứng dụng iOS">
+        <div class="card-body">
+          <h5 class="card-title">Ứng dụng iOS demo</h5>
+          <p class="card-text text-muted small">Ứng dụng SwiftUI demo, học tập và chia sẻ.</p>
+          <a class="btn btn-sm btn-outline-primary mt-2" href="ios-detail.html">Xem dự án</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="py-4 bg-light border-top">
+  <div class="container text-center small text-muted">
+    Email: <a href="mailto:caoxuanbinhdmx123@gmail.com">caoxuanbinhdmx123@gmail.com</a> | © 2025 Blog của Cao Xuân Bình
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
